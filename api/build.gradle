@@ -1,11 +1,16 @@
 plugins {
     id 'project-conventions'
+    id 'java'
+    id 'org.springframework.boot'
 }
 
 dependencies {
+    implementation 'org.springframework.boot:spring-boot-starter-web'
+    implementation 'org.springframework.boot:spring-boot-starter-validation'
+    annotationProcessor 'org.projectlombok:lombok'
     testImplementation 'org.springframework.boot:spring-boot-starter-test'
 }
 
 springBoot {
-    mainClass = 'com.reliaquest.api.ApiApplication'
+    mainClass = 'com.reliaquest.ApiApplication'
 }
